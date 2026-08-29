@@ -13,3 +13,7 @@ brew install --cask macpowerflow
 
 - The app uses a hardened ad-hoc signature (not Apple notarized yet). If macOS blocks first launch, right-click the app in Finder → Open, or allow it in System Settings → Privacy & Security.
 - Requires macOS on Apple Silicon.
+
+## License
+
+The tap configuration is available under the [MIT License](LICENSE). The distributed MacPowerFlow application carries its own license and third-party notices.
