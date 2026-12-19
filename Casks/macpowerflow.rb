@@ -1,6 +1,6 @@
 cask "macpowerflow" do
-  version "1.9.1"
-  sha256 "f9efb7412a916227eda6ed7a5ec835e04d8fbedff44d9657961f2182e66bd20c"
+  version "1.9.2"
+  sha256 "b18ce7e1a75fad3da7b0b83daa47e207d9f48cc6b353b4261bc29ff1cdacde1a"
 
   url "https://github.com/liulingfei-1/MacPowerFlow/releases/download/v#{version}/MacPowerFlow-#{version}.zip"
   name "MacPowerFlow"
