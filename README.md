@@ -25,4 +25,4 @@ brew upgrade --cask macpowerflow
 
 ## License
 
-The tap configuration is available under the [MIT License](LICENSE). The distributed MacPowerFlow application carries its own license and third-party notices.
+The tap configuration is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). The distributed MacPowerFlow application carries its own license and third-party notices.
